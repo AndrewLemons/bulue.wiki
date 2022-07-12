@@ -1,5 +1,3 @@
-# Modal
-
 ## Props
 
 | Name | Type | Default | Desc. |
